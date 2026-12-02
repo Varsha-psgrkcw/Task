@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Timetable</title>
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fff8f0;
+    margin: 0;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  h1 { color: #b5442c; margin-bottom: 5px; letter-spacing: 2px; }
+  h3 { color: #2f6f5e; margin-top: 0; font-weight: 500; }
+
+  table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: separate;
+    border-spacing: 6px;
+  }
+  th {
+    background: #2f6f5e;
+    color: #fff;
+    padding: 14px;
+    border-radius: 10px;
+  }
+  td {
+    padding: 16px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  }
+  .hour { background: #b5442c; color: #fff; }
+
+  .project { background: #ffd6a5; }
+  .st      { background: #caffbf; }
+  .fswd    { background: #9bf6ff; }
+  .ai      { background: #fdffb6; }
+  .ux      { background: #ffc6ff; }
+  .lab     { background: #bdb2ff; }
+
+  td:hover { transform: scale(1.03); transition: 0.2s; }
+
+  .footer { color: #2f6f5e; font-weight: bold; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<h1>WEEKLY TIMETABLE</h1>
+<h3>B.Sc Computer Science</h3>
+
+<table>
+  <tr>
+    <th>HOUR / DAY</th>
+    <th>MON</th><th>TUE</th><th>WED</th><th>THU</th><th>FRI</th><th>SAT</th>
+  </tr>
+
+  <tr>
+    <td class="hour">1</td>
+    <td class="project" rowspan="2">PROJECT WORK</td>
+    <td class="st">ST</td>
+    <td class="ai">AI / IOT</td>
+    <td class="project" rowspan="2">PROJECT WORK</td>
+    <td class="st">ST</td>
+    <td class="lab" rowspan="2">FSWD LAB - LAB 11</td>
+  </tr>
+
+  <tr>
+    <td class="hour">2</td>
+    <td class="fswd">FSWD</td>
+    <td class="project">PROJECT IN</td>
+    <td class="ai">AI / IOT</td>
+  </tr>
+
+  <tr>
+    <td class="hour">3</td>
+    <td class="st">ST</td>
+    <td class="project">PROJECT IN</td>
+    <td class="lab" rowspan="3">FSWD LAB - LAB 11</td>
+    <td class="st">ST</td>
+    <td class="fswd">FSWD</td>
+    <td class="st">ST</td>
+  </tr>
+
+  <tr>
+    <td class="hour">4</td>
+    <td class="fswd">FSWD</td>
+    <td class="ux">UI / UX</td>
+    <td class="ai">AI / IOT</td>
+    <td class="lab" rowspan="2">SBS: UI / UX LAB</td>
+    <td class="fswd">FSWD</td>
+  </tr>
+
+  <tr>
+    <td class="hour">5</td>
+    <td class="ai">AI / IOT</td>
+    <td class="ai">AI / IOT</td>
+    <td class="fswd">FSWD</td>
+    <td class="project">PROJECT IN</td>
+  </tr>
+</table>
+
+<p class="footer">&#10024; Keep Learning, Keep Growing &#10024;</p>
+
+</body>
+</html>
